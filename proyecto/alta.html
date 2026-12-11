@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alta de cuenta — Daniel Rendón</title>
+  <meta name="description" content="Rediseño del alta de cuenta en Spin by OXXO: celular, contraseña, INE y las pantallas que no aportaban.">
+  <meta name="theme-color" content="#272224">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@75..150,400..700&family=Fraunces:ital,opsz,wght@1,9..144,500..650&family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css?v=3">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+  <header class="header">
+    <a class="logo" href="../index.html" aria-label="Daniel Rendón, inicio">
+      <span class="logo__spin">
+        <svg class="logo__ring" viewBox="0 0 100 100" aria-hidden="true">
+          <defs><path id="orbit" d="M50 50 m-37 0 a37 37 0 1 1 74 0 a37 37 0 1 1 -74 0"/></defs>
+          <text><textPath href="#orbit">DR · DR · DR · DR · DR · </textPath></text>
+        </svg>
+      </span>
+      <svg class="logo__face" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="2.4"/>
+        <ellipse cx="23.5" cy="27" rx="3.1" ry="4.3" transform="rotate(-18 23.5 27)" fill="currentColor"/>
+        <ellipse cx="41" cy="27" rx="3.1" ry="4.3" transform="rotate(18 41 27)" fill="currentColor"/>
+        <path d="M22 40.5c3.6 5 16.4 5 20 0" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="44" cy="44" r="1.5" fill="currentColor"/>
+      </svg>
+    </a>
+    <nav class="nav" aria-label="Secciones">
+      <a href="../index.html#about">01/About</a>
+      <a href="../index.html#work">02/Work</a>
+      <a href="../index.html#contact">03/Contact</a>
+    </nav>
+  </header>
+  <main>
+    <article class="case">
+      <header class="case__top">
+        <p class="case__num">02</p>
+        <p class="case__star" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none"><path d="M32 6v52M10 32h44M14 14l36 36M50 14 14 50" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></p>
+        <div>
+          <h1>Alta de cuenta</h1>
+          <p class="case__meta">Onboarding nativo<br>Product · Conversión<br>Spin by OXXO · 2021–2025</p>
+        </div>
+      </header>
+      <figure class="stage stage--alta">
+        <div class="device">
+          <header><i></i><i></i><i></i><b>Alta</b></header>
+          <p class="device__kicker">Tres bloqueos</p>
+          <h3>Celular, clave, INE.</h3>
+          <div class="chips"><span>01 Celular</span><span>02 Clave</span><span>03 INE</span></div>
+          <div class="meter" aria-hidden="true"><b style="width:43%"></b></div>
+          <div class="device__bar">Crear cuenta</div>
+        </div>
+        <figcaption>Diagrama del flujo. No es una captura de producción.</figcaption>
+      </figure>
+      <div class="case__body">
+        <section class="block">
+          <h2>Contexto</h2>
+          <p>El alta es la puerta de una app financiera. Si el primer intento se siente inseguro o largo, la persona no vuelve. El trabajo fue rediseñar ese recorrido con patrones nativos que pudieran escalar, sin aflojar las reglas del negocio.</p>
+        </section>
+        <section class="block">
+          <h2>Diagnóstico</h2>
+          <p>En el caso público, el flujo se medía en 6 min 15 s de registro promedio, 43% de conversión y un CSAT de 76%. La fricción se concentraba en tres momentos: verificar el celular, crear la contraseña y capturar la INE.</p>
+          <p>La captura no daba margen para encuadrar el documento. El sistema, además, aceptaba copias a color y dejaba abrir una cuenta base con una identidad que no resistía una revisión seria.</p>
+        </section>
+        <section class="block">
+          <h2>Rol</h2>
+          <p>Senior product designer de account creation. Llevé el rediseño con compliance, legal, seguridad y negocio, y lo probé con personas antes de defender qué pantalla se quedaba.</p>
+        </section>
+        <section class="block">
+          <h2>Intervención</h2>
+          <p>El recorrido nuevo entra directo con “Crear cuenta”. Geolocalización, verificación del número y contraseña se reconocen porque ya viven en la memoria de la persona. El copy explica por qué pedimos la INE, qué pasa con los datos y qué ocurre si regresas.</p>
+          <p>Salieron las pantallas que no aportaban: el carrusel de beneficios, beneficiarios, código de seguridad, token, la propuesta de valor larga y una pantalla de éxito que solo alargaba el final. Las reglas de registro se reescribieron para filtrar altas que no le servían al negocio, sin convertir el formulario en un interrogatorio.</p>
+          <ul class="metrics">
+            <li><strong>6:15</strong><span>minutos de registro en el diagnóstico</span></li>
+            <li><strong>43%</strong><span>de conversión reportada en el caso</span></li>
+            <li><strong>3</strong><span>bloqueos: celular, clave, INE</span></li>
+          </ul>
+        </section>
+        <section class="block">
+          <h2>Nota</h2>
+          <blockquote>
+            <p>En un alta financiera, cada pantalla de más se siente como una duda. El craft está en quitar lo que no decide nada y explicar, en una frase, lo que sí importa.</p>
+            <footer>Nota de proyecto</footer>
+          </blockquote>
+        </section>
+      </div>
+      <a class="next" href="kyc.html"><span>Siguiente</span><strong>KYC</strong></a>
+    </article>
+  </main>
+  <footer class="footer footer--case" id="contact">
+    <div class="contact"><a href="https://www.justdanrendon.com/onboardingsbo">Caso en el<br>archivo</a></div>
+    <div class="legal">
+      <a href="../index.html#work">↗ Work</a>
+      <a href="https://www.justdanrendon.com/" target="_blank" rel="noreferrer">↗ Sitio</a>
+      <span class="copy">© 2026</span>
+    </div>
+  </footer>
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spinbox — Daniel Rendón</title>
+  <meta name="description" content="Cómo se rescató la adopción de Spinbox: gobierno del sistema, deuda técnica y documentación lista para personas y para modelos.">
+  <meta name="theme-color" content="#272224">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@75..150,400..700&family=Fraunces:ital,opsz,wght@1,9..144,500..650&family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css?v=3">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+  <header class="header">
+    <a class="logo" href="../index.html" aria-label="Daniel Rendón, inicio">
+      <span class="logo__spin">
+        <svg class="logo__ring" viewBox="0 0 100 100" aria-hidden="true">
+          <defs><path id="orbit" d="M50 50 m-37 0 a37 37 0 1 1 74 0 a37 37 0 1 1 -74 0"/></defs>
+          <text><textPath href="#orbit">DR · DR · DR · DR · DR · </textPath></text>
+        </svg>
+      </span>
+      <svg class="logo__face" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="2.4"/>
+        <ellipse cx="23.5" cy="27" rx="3.1" ry="4.3" transform="rotate(-18 23.5 27)" fill="currentColor"/>
+        <ellipse cx="41" cy="27" rx="3.1" ry="4.3" transform="rotate(18 41 27)" fill="currentColor"/>
+        <path d="M22 40.5c3.6 5 16.4 5 20 0" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="44" cy="44" r="1.5" fill="currentColor"/>
+      </svg>
+    </a>
+    <nav class="nav" aria-label="Secciones">
+      <a href="../index.html#about">01/About</a>
+      <a href="../index.html#work">02/Work</a>
+      <a href="../index.html#contact">03/Contact</a>
+    </nav>
+  </header>
+  <main>
+    <article class="case">
+      <header class="case__top">
+        <p class="case__num">01</p>
+        <p class="case__star" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none"><path d="M32 6v52M10 32h44M14 14l36 36M50 14 14 50" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></p>
+        <div>
+          <h1>Spinbox</h1>
+          <p class="case__meta">Design system<br>Product · Governance<br>Spin by OXXO · 2025</p>
+        </div>
+      </header>
+      <figure class="stage stage--spinbox">
+        <div class="device">
+          <header><i></i><i></i><i></i><b>Spinbox</b></header>
+          <p class="device__kicker">Adopción</p>
+          <h3>Tres botones. Un trabajo.</h3>
+          <div class="row"><i></i><span>Primary</span><b>vivo</b></div>
+          <div class="row dim"><i></i><span>Primary alt</span><b>deuda</b></div>
+          <div class="row dim"><i></i><span>Primary legacy</span><b>deuda</b></div>
+          <div class="device__bar">Una sola verdad</div>
+        </div>
+        <figcaption>Diagrama del problema. No es una captura de producción.</figcaption>
+      </figure>
+      <div class="case__body">
+        <section class="block">
+          <h2>Contexto</h2>
+          <p>Spin by OXXO es fintech de consumo, negocio y lealtad: 14 millones de personas activas y diez squads compartiendo una misma interfaz. El sistema ya existía. El problema era que el equipo nuevo no podía fiarse de él.</p>
+        </section>
+        <section class="block">
+          <h2>Problema</h2>
+          <p>Zeroheight estaba desactualizado. Como la documentación no coincidía con el producto, diseño inventaba variantes y desarrollo reconstruía componentes en cada sprint. Llegaron a convivir tres botones primarios para el mismo gesto. La ambigüedad aparecía tarde, en QA, y frenaba el release.</p>
+        </section>
+        <section class="block">
+          <h2>Rol</h2>
+          <p>Fui el puente entre los squads, el equipo de design system e ingeniería. Tomé la arquitectura de la documentación y el ritual de adopción: que usar el sistema fuera más rápido que evitarlo.</p>
+        </section>
+        <section class="block">
+          <h2>Intervención</h2>
+          <p>Consolidé los fundamentos —botones, headers, íconos— y los migré dentro de flujos que sí duelen si fallan: alta, home, mi cuenta, upgrade y tarjeta. Reescribí la guía con ejemplos, límites claros y enlace al repositorio.</p>
+          <p>Pasé las reglas a markdown para poder auditarlas con un modelo y ver dónde diseño y código no decían lo mismo. Abrí un canal para dudas de tokens, un intake único para pedir componentes, y office hours semanales con ingeniería antes de tocar producción.</p>
+          <ul class="metrics">
+            <li><strong>&lt; 1 sem</strong><span>de handoff en los flujos core</span></li>
+            <li><strong>5 flujos</strong><span>de producción migrados al estándar</span></li>
+            <li><strong>3 → 1</strong><span>botones primarios, una sola pieza</span></li>
+          </ul>
+        </section>
+        <section class="block">
+          <h2>Nota</h2>
+          <blockquote>
+            <p>Migrar flujos vivos no es lineal. El reto fue destapar reglas que nadie había escrito. La documentación no es un entregable: es infraestructura, y tiene que servirle a personas y a modelos.</p>
+            <footer>Nota de proyecto</footer>
+          </blockquote>
+        </section>
+      </div>
+      <a class="next" href="alta.html"><span>Siguiente</span><strong>Alta de cuenta</strong></a>
+    </article>
+  </main>
+  <footer class="footer footer--case" id="contact">
+    <div class="contact"><a href="https://www.justdanrendon.com/14682577-design-system">Caso en el<br>archivo</a></div>
+    <div class="legal">
+      <a href="../index.html#work">↗ Work</a>
+      <a href="https://www.justdanrendon.com/" target="_blank" rel="noreferrer">↗ Sitio</a>
+      <span class="copy">© 2026</span>
+    </div>
+  </footer>
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

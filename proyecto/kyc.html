@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KYC — Daniel Rendón</title>
+  <meta name="description" content="Migración de proveedor KYC, Face ID y reglas antifraude traducidas a un flujo que se puede terminar.">
+  <meta name="theme-color" content="#272224">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@75..150,400..700&family=Fraunces:ital,opsz,wght@1,9..144,500..650&family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css?v=3">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+  <header class="header">
+    <a class="logo" href="../index.html" aria-label="Daniel Rendón, inicio">
+      <span class="logo__spin">
+        <svg class="logo__ring" viewBox="0 0 100 100" aria-hidden="true">
+          <defs><path id="orbit" d="M50 50 m-37 0 a37 37 0 1 1 74 0 a37 37 0 1 1 -74 0"/></defs>
+          <text><textPath href="#orbit">DR · DR · DR · DR · DR · </textPath></text>
+        </svg>
+      </span>
+      <svg class="logo__face" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="2.4"/>
+        <ellipse cx="23.5" cy="27" rx="3.1" ry="4.3" transform="rotate(-18 23.5 27)" fill="currentColor"/>
+        <ellipse cx="41" cy="27" rx="3.1" ry="4.3" transform="rotate(18 41 27)" fill="currentColor"/>
+        <path d="M22 40.5c3.6 5 16.4 5 20 0" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="44" cy="44" r="1.5" fill="currentColor"/>
+      </svg>
+    </a>
+    <nav class="nav" aria-label="Secciones">
+      <a href="../index.html#about">01/About</a>
+      <a href="../index.html#work">02/Work</a>
+      <a href="../index.html#contact">03/Contact</a>
+    </nav>
+  </header>
+  <main>
+    <article class="case">
+      <header class="case__top">
+        <p class="case__num">03</p>
+        <p class="case__star" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none"><path d="M32 6v52M10 32h44M14 14l36 36M50 14 14 50" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></p>
+        <div>
+          <h1>KYC</h1>
+          <p class="case__meta">Biometría y compliance<br>Product · Riesgo<br>Spin by OXXO · 2021–2025</p>
+        </div>
+      </header>
+      <figure class="stage stage--kyc">
+        <div class="device">
+          <header><i></i><i></i><i></i><b>KYC</b></header>
+          <p class="device__kicker">Nivel de cuenta</p>
+          <h3>Subir de nivel sin fricción muda.</h3>
+          <div class="row"><i></i><span>Documento</span><b>encuadre</b></div>
+          <div class="row"><i></i><span>Face ID</span><b>nativo</b></div>
+          <div class="row"><i></i><span>Regla de negocio</span><b>visible</b></div>
+          <div class="device__bar">Continuar a N3</div>
+        </div>
+        <figcaption>Diagrama de estados. No es una captura de producción.</figcaption>
+      </figure>
+      <div class="case__body">
+        <section class="block">
+          <h2>Contexto</h2>
+          <p>Cambiar de proveedor de identidad en una app que ya tiene millones de cuentas no es un rediseño de pantallas. Es mudar una promesa: la persona sigue entendiendo qué le piden, y el negocio sigue pudiendo cumplir la regulación.</p>
+        </section>
+        <section class="block">
+          <h2>Problema</h2>
+          <p>El SDK nuevo resolvía la validación y el tablero operativo, y al mismo tiempo traía límites. Las reglas antifraude y de nivel de cuenta —sobre todo el paso a N3— vivían en documentos de compliance, no en la interfaz. Cuando una regla no se ve, se siente como un error.</p>
+        </section>
+        <section class="block">
+          <h2>Rol</h2>
+          <p>Llevé la migración de UX al proveedor nuevo, integré la autenticación con Face ID y traduje las reglas de negocio a estados, errores y recuperaciones que una persona puede terminar.</p>
+        </section>
+        <section class="block">
+          <h2>Intervención</h2>
+          <p>El flujo separa lo que el proveedor necesita de lo que la persona necesita entender. El encuadre del documento, el fallo recuperable y el motivo de una pausa por riesgo tienen copy y un siguiente paso. Face ID entra como un gesto ya conocido, no como un módulo aparte.</p>
+          <p>Las limitaciones del SDK se fueron cerrando en el mismo recorrido, con ingeniería, en lugar de esconderlas detrás de un mensaje genérico. El objetivo doble se mantuvo visible: mejor experiencia y cumplimiento de la regulación vigente.</p>
+          <ul class="metrics">
+            <li><strong>N3</strong><span>adopción del nivel, con menos fricción ciega</span></li>
+            <li><strong>Face ID</strong><span>como autenticación dentro del flujo</span></li>
+            <li><strong>1 proveedor</strong><span>nuevo, con sus límites resueltos en UX</span></li>
+          </ul>
+        </section>
+        <section class="block">
+          <h2>Nota</h2>
+          <blockquote>
+            <p>Una regla de compliance que no cabe en una frase no está lista para la interfaz. El trabajo es volverla específica sin volverla hostil.</p>
+            <footer>Nota de proyecto</footer>
+          </blockquote>
+        </section>
+      </div>
+      <a class="next" href="oyster.html"><span>Siguiente</span><strong>Oyster</strong></a>
+    </article>
+  </main>
+  <footer class="footer footer--case" id="contact">
+    <div class="contact"><a href="https://www.justdanrendon.com/about">Trayectoria<br>completa</a></div>
+    <div class="legal">
+      <a href="../index.html#work">↗ Work</a>
+      <a href="https://www.justdanrendon.com/" target="_blank" rel="noreferrer">↗ Sitio</a>
+      <span class="copy">© 2026</span>
+    </div>
+  </footer>
+  <script src="../js/main.js" defer></script>
+</body>
+</html>
